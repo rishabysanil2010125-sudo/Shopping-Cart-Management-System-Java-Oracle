@@ -1,0 +1,16 @@
+# IDE and build outputs
+.idea/
+*.iml
+out/
+build/
+target/
+*.class
+# Local secrets
+.env
+.env.*
+!.env.example
+# Dependencies downloaded locally
+lib/*.jar
+# OS
+.DS_Store
+Thumbs.db
